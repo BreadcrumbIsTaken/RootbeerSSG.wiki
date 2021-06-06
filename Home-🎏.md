@@ -1,3 +1,3 @@
 Welcome to the RootbeerSSG wiki!
 
-# **Coming VERY VERY SOON I promise**
+This is where you can learn you use the ver *epic* and *awesome* package called Rootbeer!
