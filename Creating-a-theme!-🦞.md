@@ -1,5 +1,9 @@
 # Let's create a cool theme for Rootbeer!
 
+To make a theme, you create a folder with the name of the theme in the themes/ directory. Then, in the config file, on the theme variable, put the name of the theme (the folder name **`it is case sensitive`**). Like if the name of the theme was, "My Epic Theme", then your folder should be named: My Epic Theme
+
+And in the config file, change the `theme: RBDefault` too `theme: My Epic Theme`
+
 Rootbeer's themes use the Jinja2 templating engine. It's syntax are ALWAYS surrounded by { }.
 
 Example:
