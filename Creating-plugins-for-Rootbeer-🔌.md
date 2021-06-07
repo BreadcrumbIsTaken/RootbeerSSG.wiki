@@ -125,9 +125,4 @@ plugins:
 
 and when you run Rootbeer, you should now see a new page in the public/ folder that contains all the pages' titles. EPICCCCCC
 
-# A list of all the variables that you can get from the `sender` parameter
-
-### `sender.pages`
-A list of all pages.
-
-# FULL API COMING VERY VERY VERY SOON
+# API Reference on another Wiki page. 
