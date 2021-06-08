@@ -58,6 +58,9 @@ List -- A list of all the content and their data. The content is stored in dicti
 ##### `sender.content_types`
 List -- A list of the content types.
 
+##### `sender.site_url`
+String. -- The site's base url.
+
 ##### `sender.md`
 Class <markdown.Markdown> -- The markdown parser.
 
@@ -110,3 +113,31 @@ Dictionary -- The site's config.
 
 ##### `rootbeer`
 The RootbeerSSG class. Use this to access things in the Plugins API in the theme.
+
+# Theme Jinja2 Filters
+
+Filters will take an input and change it. You can use a filter like this:
+
+{{ yo | <filter> }}
+
+##### mdify
+Will parse Markdown syntax into HTML.
+Example:
+```j2
+{{ '# Very epicness' | mdify  }} 
+```
+will turn into
+```html
+<h1>Very epicness</h1>
+```
+
+##### abs_url
+Will get the url of the relative path.
+Example:
+```j2
+{{ '../static/image/very_cool_img.png' | abs_url  }}
+```
+will turn into
+```html
+https://example.com/static/image/very_cool_img.png
+```
