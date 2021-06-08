@@ -117,8 +117,9 @@ The RootbeerSSG class. Use this to access things in the Plugins API in the theme
 # Theme Jinja2 Filters
 
 Filters will take an input and change it. You can use a filter like this:
-
+```j2
 {{ yo | <filter> }}
+```
 
 ##### mdify
 Will parse Markdown syntax into HTML.
